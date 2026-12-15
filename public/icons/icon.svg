@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#667eea"/>
+      <stop offset="50%" stop-color="#6e60c9"/>
+      <stop offset="100%" stop-color="#764ba2"/>
+    </linearGradient>
+    <linearGradient id="crownGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="45%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="lineGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <filter id="glowShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#2e1065" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded gradient background -->
+  <rect width="512" height="512" rx="116" fill="url(#bgGrad)"/>
+
+  <!-- Subtle diagonal glass highlight -->
+  <path d="M0 116 C0 52 52 0 116 0 L396 0 C440 0 478 24 498 60 L0 300 Z" fill="#ffffff" opacity="0.08"/>
+
+  <!-- Subtle outer decorative ring -->
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="5"/>
+
+  <!-- Subtle chess squares accent in corners -->
+  <g fill="#ffffff" opacity="0.07">
+    <rect x="64" y="64" width="44" height="44" rx="8"/>
+    <rect x="116" y="116" width="44" height="44" rx="8"/>
+    <rect x="404" y="352" width="44" height="44" rx="8"/>
+    <rect x="352" y="404" width="44" height="44" rx="8"/>
+  </g>
+
+  <!-- Main Crown with horizontal bar/line underneath (echoing Lucide Crown) -->
+  <g filter="url(#glowShadow)">
+    <!-- Crown body (outlined + soft filled style matching the in-app icon aesthetic) -->
+    <path d="M126 322 L98 184 C96 175 107 169 114 175 L186 232 C192 237 201 235 205 228 L247 148 C251 140 261 140 265 148 L307 228 C311 235 320 237 326 232 L398 175 C405 169 416 175 414 184 L386 322 C384 331 376 338 366 338 L146 338 C136 338 128 331 126 322 Z"
+          fill="url(#crownGold)"
+          stroke="#ffffff"
+          stroke-width="14"
+          stroke-linejoin="round"
+          stroke-linecap="round"/>
+
+    <!-- Jewel dots on the 3 peaks -->
+    <circle cx="104" cy="156" r="14" fill="#fef3c7" stroke="#ffffff" stroke-width="5"/>
+    <circle cx="256" cy="122" r="17" fill="#fef3c7" stroke="#ffffff" stroke-width="5"/>
+    <circle cx="408" cy="156" r="14" fill="#fef3c7" stroke="#ffffff" stroke-width="5"/>
+
+    <!-- Signature horizontal line underneath the crown -->
+    <rect x="118" y="370" width="276" height="24" rx="12" fill="url(#lineGold)"/>
+  </g>
+</svg>
